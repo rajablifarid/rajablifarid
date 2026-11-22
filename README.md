@@ -1,9 +1,9 @@
 <h1 align="center">Hi there, I'm Farid Rajabli 👋</h1>
 
-<h3 align="center">IT Specialist | Cybersecurity Enthusiast</h3>
+<h3 align="center">Aspiring Cybersecurity Analyst</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/rajablifarid" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajablifarid" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/farid-rajabli-7bb436297" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajablifarid" height="30" width="40" /></a>
 </p>
 
 ---

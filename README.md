@@ -18,54 +18,6 @@ I focus on developing practical skills through hands-on labs, technical exercise
 
 ---
 
-### 🎓 Education
-
-* **Azerbaijan State University of Economics (UNEC)** | *Master of Business Administration - MBA, Management* (Sep 2023 - Jun 2025)
-* **Azerbaijan State Oil and Industry University (ASOIU)** | *Bachelor's degree, Information Technology* (Sep 2019 - Aug 2023)
-
----
-
-### 🏅 Licenses & Certifications
-
-* 🛡️ **Information Security Foundations** - Hack The Box
-* 🐧 **NDG Linux Unhatched** - Cisco Networking Academy
-* 🔒 **Introduction to Cybersecurity** - Cisco Networking Academy
-* 🐙 **Introduction to Git** - Microsoft
-* 🌐 **IT & Network Foundation** - Ingress Academy
-
----
-
-### ⚙️ Tech Stack & Skills
-
-**Cybersecurity & Networking:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox"/>
-  <img src="https://img.shields.io/badge/Cisco-049fd9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-</p>
-
-**Tools & Version Control:**
-<p align="left">
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
-
----
-*“The best way to predict the future is to create it.”*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### 🧪 Practical Experience & Projects
 
 **Cybersecurity Portfolio**
@@ -102,20 +54,21 @@ A collection of my hands-on cybersecurity activities, lab write-ups, and future 
 
 ---
 
-### 🏅 Certifications & Learning
+### 🏅 Licenses & Certifications
 
-- **Information Security Foundations** — Hack The Box
-- **Introduction to Git** — Microsoft
-- **IT & Network Foundation** — Ingress Academy
-- **NDG Linux Unhatched** — Cisco Networking Academy
-- **Introduction to Cybersecurity** — Cisco Networking Academy
+* 🛡️ **Information Security Foundations** - Hack The Box
+* 🔒 **Introduction to Cybersecurity** - Cisco Networking Academy
+* 🐙 **Introduction to Git & Github** - Microsoft
+* 🐧 **NDG Linux Unhatched** - Cisco Networking Academy
+* 📝 **Networking Basics** - Cisco Networking Academy
+* 🌐 **IT & Network Foundation** - Ingress Academy
 
 ---
 
 ### 🔗 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/rajablifarid" target="_blank">
+  <a href="https://www.linkedin.com/in/farid-rajabli-7bb436297" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/rajablifarid/Cybersecurity-Portfolio" target="_blank">

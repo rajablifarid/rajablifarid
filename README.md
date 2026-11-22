@@ -54,7 +54,7 @@ A collection of my hands-on cybersecurity activities, lab write-ups, and future 
 
 ---
 
-### 🏅 Licenses & Certifications
+### 🏅 Certifications & Learning
 
 * 🛡️ **Information Security Foundations** - Hack The Box
 * 🔒 **Introduction to Cybersecurity** - Cisco Networking Academy

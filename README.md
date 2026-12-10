@@ -1,5 +1,3 @@
-# 👋 Hi there, I'm Farid Rajabli
-
 <h1 align="center">Hi there, I'm Farid Rajabli 👋</h1>
 
 <h3 align="center">Aspiring SOC Analyst | Blue Team | Cybersecurity</h3>

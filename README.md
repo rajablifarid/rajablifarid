@@ -89,8 +89,8 @@ A collection of hands-on cybersecurity labs, technical exercises, and practical 
 
 ### 🏆 Certifications & Courses
 
-* 🛡️ **Certified Cybersecurity Foundations (CORE)** - Hackviser
 * 🔒 **Certified Blue Team Fundamentals (BTF)** - CyberWarfare Labs
+* 🛡️ **Certified Cybersecurity Foundations (CORE)** - Hackviser
 * 🐙 **Introduction to Cybersecurity** - Cisco Networking Academy
 * 🐧 **NDG Linux Unhatched** - Cisco Networking Academy
 * 📝 **Networking Basics** - Cisco Networking Academy
